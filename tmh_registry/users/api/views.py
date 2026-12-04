@@ -101,7 +101,7 @@ class SignInView(BaseUserManagementView):
 
         if not user:
             raise Exception(
-                f"The username and/or password provided are invalid.",
+                "The username and/or password provided are invalid.",
                 status.HTTP_400_BAD_REQUEST,
             )
 
