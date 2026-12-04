@@ -94,13 +94,6 @@ class SignInView(BaseUserManagementView):
 
         username = serializer.data.get("username")
         password = serializer.data.get("password")
-
-        user_obj = User.objects.filter(username=username).first()
-        if user_obj:
-            add_info = f"User exists: {username}, is_active: {user_obj.is_active}, is_superuser: {user_obj.is_superuser}, is_staff: {user_obj.is_staff}"
-        else:
-            add_info = f"User NOT found in database: {username}"
-
         user = authenticate(
             username=username,
             password=password,
@@ -108,7 +101,7 @@ class SignInView(BaseUserManagementView):
 
         if not user:
             raise Exception(
-                f"The username and/or password provided are invalid: {add_info}",
+                f"The username and/or password provided are invalid.",
                 status.HTTP_400_BAD_REQUEST,
             )
 
