@@ -8,19 +8,19 @@ uvicorn[standard]==0.30.6  # https://github.com/encode/uvicorn
 
 # Django
 # ------------------------------------------------------------------------------
-django-storages[boto3]==1.14.4  # https://github.com/jschneier/django-storages
-django==4.2.16  # https://www.djangoproject.com/
-django-environ==0.11.2  # https://github.com/joke2k/django-environ
-django-model-utils==4.5.1  # https://github.com/jazzband/django-model-utils
-django-crispy-forms==1.14.0  # https://github.com/django-crispy-forms/django-crispy-forms
-django-redis==5.4.0  # https://github.com/jazzband/django-redis
-django-timezone-field==5.1  # https://github.com/mfogel/django-timezone-field/
-django-cors-headers==4.4.0 # https://github.com/adamchainz/django-cors-headers
+django-storages[boto3]>=1.14.4,<2.0  # https://github.com/jschneier/django-storages
+django~=5.2.0  # https://www.djangoproject.com/
+django-environ>=0.11.2,<1.0  # https://github.com/joke2k/django-environ
+django-model-utils>=4.5.1,<6.0  # https://github.com/jazzband/django-model-utils
+django-crispy-forms>=1.14.0,<2.0  # https://github.com/django-crispy-forms/django-crispy-forms
+django-redis>=5.4.0,<6.0  # https://github.com/jazzband/django-redis
+django-timezone-field>=5.1,<8.0  # https://github.com/mfogel/django-timezone-field/
+django-cors-headers>=4.4.0,<5.0 # https://github.com/adamchainz/django-cors-headers
 django-csp==3.8  # https://github.com/mozilla/django-csp
-whitenoise==6.7.0 # https://github.com/evansd/whitenoise
-django-filter==23.5
-django-import-export==3.3.7
+whitenoise>=6.7.0,<7.0 # https://github.com/evansd/whitenoise
+django-filter>=24.3,<26.0
+django-import-export>=3.3.7,<4.0
 
 # Django REST Framework
-djangorestframework==3.15.2  # https://github.com/encode/django-rest-framework
-drf-yasg==1.21.7 # https://github.com/axnsan12/drf-yasg
+djangorestframework>=3.15.2,<3.17  # https://github.com/encode/django-rest-framework
+drf-yasg>=1.21.8,<1.22 # https://github.com/axnsan12/drf-yasg
